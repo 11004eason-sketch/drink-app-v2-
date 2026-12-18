@@ -5,7 +5,8 @@
 - SPEC.md 第 5 欄「不做清單」列的功能，就算你覺得有用也不要做；想加功能先問我
 - 主程式放在 app.py；計算總杯數、總金額的部分寫成獨立的函式
 - 除了 streamlit，不安裝任何套件，除非我同意；需要的套件寫進 requirements.txt
-- 菜單和價格放在 menu.json，程式從檔案讀，不要寫死在 app.py 裡
+- 菜單
+-和價格放在 menu.json，程式從檔案讀，不要寫死在 app.py 裡
 - 密碼一律放 st.secrets，不寫進程式或任何會推上 GitHub 的檔案；不做帳號登入系統
 - 不要建立虛擬環境（venv），直接用系統的 python3；在本機試跑一律用 python3 -m streamlit run app.py
 - 建立 .gitignore，排除 .idea/、.venv/、__pycache__/、.DS_Store
